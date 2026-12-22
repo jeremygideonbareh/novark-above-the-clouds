@@ -1,0 +1,22 @@
+{
+  "name": "Novark Studio",
+  "short_name": "Novark",
+  "description": "Websites, online stores, booking systems, WhatsApp ordering and AI chatbots for local businesses in Shillong, Bangalore and beyond.",
+  "start_url": "/novark-above-the-clouds/",
+  "scope": "/novark-above-the-clouds/",
+  "display": "standalone",
+  "background_color": "#0c1c20",
+  "theme_color": "#e6ebf1",
+  "icons": [
+    {
+      "src": "/novark-above-the-clouds/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/novark-above-the-clouds/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+# Novark
+
+> Novark is a web design studio in Shillong and Bangalore, India. We design websites, online stores and apps for small businesses, and you try a free working demo before you pay anything.
+
+## Pages
+- [Website Design for Small Business, Free Demo First | Novark](https://novarkstudio.in/): Novark designs websites, online stores and apps for small businesses. Try a free working demo of yours before you pay. Based in Shillong and Bangalore, India.
+- [Website, Store and App Services in India | Novark](https://novarkstudio.in/services/): Ten services for small businesses: websites, online stores, apps, WhatsApp ordering, booking, local SEO, GEO and more. Free demo first.
+- [Business Website Design, Free Demo First | Novark](https://novarkstudio.in/services/business-websites/): A website for your shop or service that works well on phones, shows hours and directions, and lets people call or message you. Free demo first.
+- [Logo and Brand Identity Design | Novark](https://novarkstudio.in/services/brand-identity/): A logo, colours and type for your small business that stay clear on your shop sign, packaging, menu and phone screen. See a free demo first.
+- [Local SEO for Google Search and Maps | Novark](https://novarkstudio.in/services/local-seo/): Local SEO for small businesses: a complete Google Business Profile, clear pages and matching details, so people nearby can find and call you.
+- [GEO: Get Understood by AI Assistants | Novark](https://novarkstudio.in/services/geo/): GEO helps ChatGPT, Gemini and other AI assistants understand your business, with clear facts and matching listings. No mention is guaranteed.
+- [Online Store Design with UPI Payments | Novark](https://novarkstudio.in/services/online-stores/): An online store for your shop with UPI and card payments, cash on delivery if you want it, and one place to see orders. Try a free demo first.
+- [WhatsApp Ordering System for Shops | Novark](https://novarkstudio.in/services/whatsapp-ordering/): Customers pick from your digital menu and send one WhatsApp order with quantities and total. For food places, home bakers and local shops.
+- [Online Booking Systems for Appointments | Novark](https://novarkstudio.in/services/booking-systems/): Let customers book a time or a table online. You control which slots are open, with reminders and optional deposits. Try a free demo first.
+- [App Development for Small Businesses | Novark](https://novarkstudio.in/services/apps/): Android, iPhone and web apps for your customers or your staff, built around how you already work. A free working demo before you pay.
+- [AI Chatbots with WhatsApp Handover | Novark](https://novarkstudio.in/services/ai-chatbots/): A chatbot that answers prices, stock and opening times from information you approve, then hands the customer to you on WhatsApp.
+- [Custom Admin Panels for Small Businesses | Novark](https://novarkstudio.in/services/admin-panels/): A private dashboard to change prices, manage bookings and check sales from your phone or computer, with the right access for each staff member.
+- [Websites Built for Local Businesses | Our Work | Novark](https://novarkstudio.in/work/): Open websites Novark built for bakeries, shops, pet care, property, weddings and events in Shillong, Meghalaya. Then try a free demo of yours.
+- [About Novark | Web Design in Shillong and Bangalore](https://novarkstudio.in/studio/): Novark is a web design studio in Shillong and Bangalore, founded by developer Jeremy Bareh. Who we are, how we work and how to reach us.
+- [Questions about Novark: Price, Reviews, Ownership](https://novarkstudio.in/questions/): Straight answers about Novark: what a website costs, who runs it, reviews, timelines, ownership, payment, Google rankings and life after launch.
+- [Contact Novark: Get a Free Website Demo](https://novarkstudio.in/contact/): Ask Novark for a free working demo of your website, store or app. Use the form, WhatsApp, phone or email. Monday to Saturday, 9:30 am to 8 pm IST.
+- [Web Design in Shillong, Free Demo First | Novark](https://novarkstudio.in/web-design-shillong/): Web design in Shillong for bakeries, shops, pet care and more. See local websites we built, then try a free working demo of yours.
+
+## Client websites
+- [Robert Junior](https://robertjunior.in/): Pâtisserie
+- [Mynséra](https://mynsera.in/): Wedding invitations
+- [The Roots](https://jeremygideonbareh.github.io/the-roots-studio-preview/): Print shop, in development
+- [G.B The Baby Spot](https://gbthebabyspot.shop/): Kids’ wear and toys
+- [Avana Real Estate](https://jeremygideonbareh.github.io/avana-homes/): Land and homes
+- [Savor by Dee](https://savorbydee.in/): Online bakery
+- [Gods Creatures](https://godscreaturespet.in/): Pet grooming
+- [Crumbs Bakery & Cafe](https://crumbsbakery.in/): Bakery and café
+- [Meghalaya MUN](https://meghalayamun.in/): Student conference
+- [A-1 Enterprises](https://jeremygideonbareh.github.io/pet-grooming-website-/): Pet care and training
+
+## Contact
+- novark@novarkstudio.in
+- +91 92334 85873
